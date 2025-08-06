@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\bless\Downloads\book lending system\main.py", line 133, in main
+    else:
+        ^^
+  File "C:\Users\bless\Downloads\book lending system\lending_tracker.py", line 186, in check_overdues
+    pass
+NameError: name 'pause' is not defined
+
+Traceback (most recent call last):
+  File "C:\Users\bless\Downloads\book lending system\main.py", line 185, in main
+    lending.check_overdues()
+  File "C:\Users\bless\Downloads\book lending system\lending_tracker.py", line 233, in check_overdues
+    pause()
+    ^^^^^
+NameError: name 'pause' is not defined
+

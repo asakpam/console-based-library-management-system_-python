@@ -1,0 +1,8 @@
+
+Borrowed: {'isbn': '110-2-12-203955-0', 'borrower_id': '11167338', 'borrower_name': 'BLESS', 'borrower_contact': '0551185545', 'borrow_date': '2025-07-09', 'return_date': '2025-07-23', 'status': 'borrowed'}
+Borrowed: {'isbn': '110-2-12-203945-0', 'borrower_id': '12345678', 'borrower_name': 'PHILIP', 'borrower_contact': '054332888', 'borrow_date': '2025-07-09', 'return_date': '2025-07-23', 'status': 'borrowed'}
+Returned: {'isbn': '110-2-12-203945-0', 'borrower_id': '12345678', 'borrower_name': 'PHILIP', 'borrower_contact': '054332888', 'borrow_date': '2025-07-09', 'return_date': '2025-07-23', 'status': 'returned'}
+Borrowed: {'isbn': '110-2-12-203945-0', 'borrower_id': '12345679', 'borrower_name': 'POUNDS', 'borrower_contact': '0542228883', 'borrow_date': '2025-07-09', 'return_date': '2025-07-23', 'status': 'borrowed'}
+Borrowed: {'isbn': '110-2-12-203950-0', 'borrower_id': '11348909', 'borrower_name': 'PHILIP', 'borrower_contact': '0505892321', 'borrow_date': '2025-07-09', 'return_date': '2025-07-23', 'status': 'borrowed'}
+Borrowed: {'isbn': '110-2-12-203945-0', 'borrower_id': '11243569', 'borrower_name': 'EMMANUEL', 'borrower_contact': '0546538978', 'borrow_date': '2025-07-09', 'return_date': '2025-07-23', 'status': 'borrowed'}
+Overdue: {'isbn': '110-2-12-203955-0', 'borrower_id': '11167338', 'borrower_name': 'BLESS', 'borrower_contact': '0551185545', 'borrow_date': '2025-06-02', 'return_date': '2025-06-16', 'status': 'overdue'}, Fine: $23

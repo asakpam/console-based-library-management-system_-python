@@ -1,0 +1,106 @@
+{
+  "SCI-FI": [
+    {
+      "title": "DUNE",
+      "author": "FRANK HERBERT",
+      "isbn": "110-2-12-203945-0",
+      "year": "2025",
+      "publisher": "CHILTON BOOKS",
+      "shelf": "510.1/A123 on the top shelf of the first bookcase"
+    },
+    {
+      "title": "FOUNDATION",
+      "author": "ISAAC ASIMOV",
+      "isbn": "110-2-12-203946-0",
+      "year": "2025",
+      "publisher": "GNOME PRESS",
+      "shelf": "510.1/A124 on the top shelf of the second bookcase"
+    },
+    {
+      "title": "1984",
+      "author": "GEORGE ORWELL",
+      "isbn": "110-2-12-203947-0",
+      "year": "2025",
+      "publisher": "SECKER AND WARBURG",
+      "shelf": "510.1/A125 on the top shelf of the third bookcase"
+    }
+  ],
+  "FANTASY": [
+    {
+      "title": "THE FELLOWSHIP OF THE RING",
+      "author": "J.R.R. TOLKIEN",
+      "isbn": "110-2-12-203948-0",
+      "year": "2025",
+      "publisher": "GEORGE ALLEN AND UNWIN",
+      "shelf": "510.1/A126 on the bottom shelf of the first bookcase"
+    },
+    {
+      "title": "A GAME OF THRONES",
+      "author": "GEORGE R.R. MARTIN,",
+      "isbn": "110-2-12-203949-0",
+      "year": "2025",
+      "publisher": "BATMAN BOOKS",
+      "shelf": "510.1/A127 on the top shelf of the second bookcase"
+    },
+    {
+      "title": "THE LION, THE WITCH, AND THE WARDROBE",
+      "author": "C.S. LEWIS",
+      "isbn": "110-2-12-203950-0",
+      "year": "2025",
+      "publisher": "GEOFFREY BLES",
+      "shelf": "510.1/A128 on the top shelf of the third bookcase"
+    }
+  ],
+  "ROMANCE": [
+    {
+      "title": "PRIDE AND PREJUDICE",
+      "author": "JANE AUSTEN",
+      "isbn": "110-2-12-203951-0",
+      "year": "2025",
+      "publisher": "T.EGERTON",
+      "shelf": "510.1/A129 on the bottom shelf of the third bookcase"
+    },
+    {
+      "title": "IT ENDS WITH US",
+      "author": "COLLEEN HOOVER",
+      "isbn": "110-2-12-203952-0",
+      "year": "2016",
+      "publisher": "ATRIA BOOKS",
+      "shelf": "510.1/A130 on the top shelf of the fourth bookcase"
+    },
+    {
+      "title": "OUTLANDER",
+      "author": "DIANA GABALDON",
+      "isbn": "110-2-12-203953-0",
+      "year": "1991",
+      "publisher": "DELACORTE PRESS",
+      "shelf": "510.1/A131 on the bottom shelf of the fourth bookcase"
+    }
+  ],
+  "HORROR": [
+    {
+      "title": "DRACULA",
+      "author": "BRAM STOKER",
+      "isbn": "110-2-12-203954-0",
+      "year": "1856",
+      "publisher": "ARCHIBALD CONSTABLE AND COMPANY",
+      "shelf": "510.1/A132 on the top shelf of the fifth bookcase"
+    },
+    {
+      "title": "FRANKENSTEIN",
+      "author": "MARY SHELLY",
+      "isbn": "110-2-12-203955-0",
+      "year": "1992",
+      "publisher": "LACKINGTON",
+      "shelf": "510.1/A133 on the bottom shelf of the third bookcase"
+    },
+    {
+      "title": "THE HAUNTING OF HILL HOUSE",
+      "author": "SHIRLEY JACKSON",
+      "isbn": "110-2-12-203956-0",
+      "year": "2001",
+      "publisher": "VIKING PRESS",
+      "shelf": "510.1/A134 on the top shelf of the fifth bookcase"
+    }
+  ]
+}
